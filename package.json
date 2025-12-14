@@ -17,5 +17,10 @@
     "cli",
     "tailwindcss"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/code-shubhambhatt/setup-tailwind-vite"
+  },
+  "homepage": "https://github.com/code-shubhambhatt/setup-tailwind-vite#readme",
   "license": "MIT"
 }
