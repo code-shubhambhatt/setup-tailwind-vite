@@ -1,0 +1,21 @@
+{
+  "name": "setup-tailwind-vite",
+  "version": "1.1.0",
+  "description": "CLI to set up Tailwind CSS in Vite + React projects with safe and clean modes",
+  "type": "module",
+  "bin": {
+    "setup-tailwind-vite": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "tailwind",
+    "vite",
+    "react",
+    "cli",
+    "tailwindcss"
+  ],
+  "license": "MIT"
+}
